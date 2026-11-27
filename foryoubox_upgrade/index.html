@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fffaf8">
+  <title>ForYouBox — Maxsus sovg‘a boxlar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#home"><span>ForYou</span>Box</a>
+  <nav id="mainNav">
+    <a href="#home">Bosh sahifa</a><a href="#boxes">Boxlar</a><a href="#couples">Juftliklar</a><a href="#categories">Kategoriyalar</a><a href="#trending">Trendlar</a>
+  </nav>
+  <div class="header-actions">
+    <button id="themeBtn" title="Tungi rejim" aria-label="Tungi rejim">☾</button>
+    <button id="searchBtn" title="Qidirish" aria-label="Qidirish">⌕</button>
+    <button id="favBtn" title="Sevimlilar">♡ <b id="favCount">0</b></button>
+    <button id="cartBtn" title="Savatcha">🛒 <b id="cartCount">0</b></button>
+    <button id="menuBtn" class="mobile-only" aria-label="Menyu">☰</button>
+  </div>
+</header>
+
+<div id="searchPanel" class="search-panel">
+  <input id="searchInput" placeholder="Box qidiring: juftlik, tug‘ilgan kun, self care...">
+  <button id="closeSearch" aria-label="Qidiruvni yopish">✕</button>
+</div>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <span class="eyebrow">🎁 Har bir lahza uchun</span>
+      <h1>Siz uchun yaratilgan <em>maxsus box.</em></h1>
+      <p>Har bir inson, har bir kayfiyat va har bir maxsus lahza uchun chiroyli sovg‘alarni kashf eting.</p>
+      <div class="hero-buttons"><a href="#boxes" class="btn primary">Boxlarni ko‘rish</a><a href="#trending" class="btn ghost">Trendlarni ko‘rish →</a></div>
+      <div class="hero-stats"><span><b>500+</b>Box</span><span><b>4.9/5</b>Reyting</span><span><b>24/7</b>Buyurtma</span></div>
+    </div>
+    <div class="hero-art">
+      <div class="floating f1">🔥 Trend</div><div class="floating f2">🏆 Bestseller</div>
+      <div class="gift-box"><div class="ribbon"></div><div class="bow">✦</div><div class="box-label">ForYou<small>BOX</small></div></div>
+    </div>
+  </section>
+
+  <section id="categories" class="section">
+    <div class="section-head"><div><span class="eyebrow">Kashf eting</span><h2>O‘zingizga mos boxni toping</h2></div></div>
+    <div class="categories">
+      <button class="cat" data-cat="Barchasi">🎁<span>Barchasi</span></button>
+      <button class="cat" data-cat="Juftliklar">❤️<span>Juftliklar</span></button>
+      <button class="cat" data-cat="Qizlar">🎀<span>Qizlar uchun</span></button>
+      <button class="cat" data-cat="Yigitlar">🧢<span>Yigitlar uchun</span></button>
+      <button class="cat" data-cat="Tug‘ilgan kun">🎂<span>Tug‘ilgan kun</span></button>
+      <button class="cat" data-cat="Self Care">✨<span>Self Care</span></button>
+      <button class="cat" data-cat="Trend">🔥<span>Trendda</span></button>
+      <button class="cat" data-cat="Do‘stlik">🫂<span>Do‘stlik</span></button>
+    </div>
+  </section>
+
+  <section id="boxes" class="section products-section">
+    <div class="section-head"><div><span class="eyebrow">Siz tanlaganlar</span><h2 id="productTitle">Barcha boxlar</h2></div>
+      <select id="sort"><option value="popular">Mashhurlik</option><option value="priceLow">Narx: pastdan</option><option value="priceHigh">Narx: yuqoridan</option><option value="rating">Reyting</option></select>
+    </div>
+    <div id="products" class="products"></div>
+  </section>
+
+  <section id="trending" class="feature-banner">
+    <div><span class="eyebrow">🔥 Trenddagi imkoniyat</span><h2>O‘z Boxingni yarat</h2><p>Box turini tanlang, ichiga yoqqan mahsulotlaringizni qo‘shing va o‘zingizga mos sovg‘ani yarating.</p><button class="btn primary" id="builderBtn">Boshlash →</button></div>
+    <div class="mini-box">🎁</div>
+  </section>
+
+  <section id="couples" class="section">
+    <div class="section-head"><div><span class="eyebrow">Ikki kishi uchun ❤️</span><h2>Juftliklar uchun</h2></div></div>
+    <div id="coupleProducts" class="products"></div>
+  </section>
+
+  <section class="section moments">
+    <div class="section-head"><div><span class="eyebrow">Maxsus kunlar</span><h2>Har bir lahza uchun</h2></div></div>
+    <div class="moment-grid">
+      <button data-cat="Tug‘ilgan kun">🎂<b>Tug‘ilgan kun</b><small>Unutilmas surprise</small></button>
+      <button data-cat="Juftliklar">❤️<b>Yubiley</b><small>Ikki kishi uchun</small></button>
+      <button data-cat="Do‘stlik">🫂<b>Do‘stlik</b><small>Eng yaqin inson uchun</small></button>
+      <button data-cat="Self Care">✨<b>Shunchaki sovg‘a</b><small>Kayfiyat uchun</small></button>
+    </div>
+  </section>
+
+  <section class="reviews section">
+    <div class="section-head"><div><span class="eyebrow">Mijozlar fikri</span><h2>Ular nima deyishadi?</h2></div></div>
+    <div class="review-grid">
+      <article>“Box juda chiroyli qadoqlangan, ichidagi narsalar ham ajoyib. Sovg‘a qilgan insonim juda xursand bo‘ldi.”<b>— Madina ⭐⭐⭐⭐⭐</b></article>
+      <article>“Saytdan tanlash juda oson. Ayniqsa juftliklar uchun boxlar menga yoqdi.”<b>— Aziz ⭐⭐⭐⭐⭐</b></article>
+      <article>“Custom box funksiyasi juda zo‘r ekan. Hammasini o‘zim tanladim.”<b>— Zilola ⭐⭐⭐⭐⭐</b></article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div><a class="logo" href="#home"><span>ForYou</span>Box</a><p>Chiroyli lahzalar uchun chiroyli boxlar.</p></div>
+  <div><h4>Do‘kon</h4><a href="#boxes">Boxlar</a><a href="#categories">Kategoriyalar</a><a href="#couples">Juftliklar</a></div>
+  <div><h4>Yordam</h4><a href="#footer">Yetkazib berish</a><a href="#footer">Qaytarish</a><a href="#footer">FAQ</a></div>
+  <div><h4>Yangiliklar</h4><p>Birinchi boxingizga 10% chegirma oling.</p><div class="subscribe"><input type="email" placeholder="Email"><button aria-label="Obuna bo‘lish">→</button></div></div>
+</footer>
+
+<div id="overlay" class="overlay"></div>
+<aside id="cartDrawer" class="drawer">
+  <div class="drawer-head"><h2>Savatcha</h2><button id="closeCart">✕</button></div>
+  <div id="cartItems"></div>
+  <div class="cart-total"><span>Jami</span><strong id="cartTotal">0 so‘m</strong></div>
+  <button id="checkout" class="btn primary full">Buyurtma berish</button>
+</aside>
+
+<div id="modal" class="modal"><div class="modal-card"><button class="modal-close" id="modalClose">✕</button><div id="modalContent"></div></div></div>
+
+<!-- Admin login: Ctrl + Enter orqali ochiladi -->
+<div id="adminLogin" class="modal admin-modal" aria-hidden="true">
+  <div class="modal-card admin-login-card">
+    <button class="modal-close" id="adminLoginClose">✕</button>
+    <span class="eyebrow">🔐 Maxsus kirish</span><h2>Admin panel</h2>
+    <p>Davom etish uchun administrator parolini kiriting.</p>
+    <form id="adminLoginForm">
+      <label for="adminPassword">Admin parol</label>
+      <input id="adminPassword" type="password" placeholder="Parolni kiriting" autocomplete="current-password" required>
+      <p id="adminLoginError" class="form-error"></p>
+      <button class="btn primary full" type="submit">Kirish →</button>
+    </form>
+    <small class="admin-hint">Yopish: Esc</small>
+  </div>
+</div>
+
+<div id="adminPanel" class="modal admin-modal" aria-hidden="true">
+  <div class="modal-card admin-panel-card">
+    <button class="modal-close" id="adminPanelClose">✕</button>
+    <span class="eyebrow">⚙️ Boshqaruv</span><h2>ForYouBox admin</h2>
+    <p>Yangi box qo‘shing. Rasm uchun to‘g‘ridan-to‘g‘ri rasm URL manzilini kiriting.</p>
+    <form id="adminProductForm" class="admin-form">
+      <label>Box nomi<input name="name" required maxlength="60" placeholder="Masalan: Premium Gift Box"></label>
+      <label>Kategoriya<select name="category"><option>Juftliklar</option><option>Qizlar</option><option>Yigitlar</option><option>Tug‘ilgan kun</option><option>Self Care</option><option>Do‘stlik</option><option>Trend</option><option>Barchasi</option></select></label>
+      <label>Narxi (so‘m)<input name="price" type="number" min="1000" required placeholder="199000"></label>
+      <label>Rasm URL manzili<input name="image" type="url" required placeholder="https://..."></label>
+      <label class="wide">Qisqa tavsif<textarea name="description" rows="2" required placeholder="Box haqida qisqacha..."></textarea></label>
+      <button class="btn primary wide" type="submit">＋ Box qo‘shish</button>
+    </form>
+    <div class="admin-products-head"><h3>Qo‘shilgan boxlar</h3><button id="adminLogout" class="btn ghost">Chiqish</button></div>
+    <div id="adminProductList" class="admin-product-list"></div>
+    <p class="admin-security-note">Eslatma: bu demo admin himoyasi brauzer ichida ishlaydi. Haqiqiy do‘kon uchun parol serverda tekshirilishi kerak.</p>
+  </div>
+</div>
+<div id="toast" class="toast"></div>
+<script src="script.js"></script>
+</body>
+</html>
